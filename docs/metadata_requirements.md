@@ -28,7 +28,7 @@ Currently allowed values are: v1, v2, v2.5, v3, lipocyte painting, neuro paintin
 `Cell_Line_Name` (Name of the cell line, if named).*
 
 ```text
-Currently allowed values are: A549, BioIVT LIVERPOOL, C2C12, HeLa, HepG2, HepaRG, HEK293T, Huh7, MCF-7, N2a, SH-SY5Y, U2OS, None
+Currently allowed values are: A-673, A549, ATRT-310, ATRT-311 FHTC, BioIVT LIVERPOOL, C2C12, CCD 841 CoN, CF1500, CHLA-10, CHLA-113, CHLA-186, CHLA-194, CHLA-196, CHLA-200, CHLA-203, CHLA-210, CHLA-218, CHLA-25, CHLA-258, CHLA-262, CHP-134, CHP-212, CHP-212-1020, CHP-212-EV, COG-AR-397hnb, COG-E-352, COG-EP-280, COG-R-466h, COG-W-408, D283, D425, DAOY, EPD-210 FHTC, G292, G401, G402, HEK293T, HeLa, HepaRG, HepG2, HMC3, Huh7, IMR32, KNS-42, KP-N-YN, MCF-7, N2a, NB-1, ONS-76, PA1, PBT-04FH, PBT-05FH, RD, RH-30, RH-4, RH-41, Saos-2, SH-SY5Y, SJ-GBM2, SJSA-1, SK-N-AS, SK-N-DZ, SK-N-MC, SKNAS-1020, SKNAS-EV, TC-71, U2-OS, U2OS, WI-38, WPMY-1, X0092, None
 ```
 
 `Cell_Line_Type` (Cell type):
@@ -99,7 +99,7 @@ Examples of each of these labels is visible in our harmonized ontology.
 `Label_Fluorophore` (Fluorophore conjugated to reagent or dye variant):
 
 ```text
-Currently allowed values are: 14, 33342, Acridine Orange, Alexa Fluor 488, Alexa Fluor 555, Alexa Fluor 562/624, Alexa Fluor 568, Alexa Fluor 594, Deep Red, PhenoVue Fluor 488, PhenoVue Fluor 512, PhenoVue Fluor 555, PhenoVue Fluor 568, PhenoVue Fluor 641, Texas Red, None
+Currently allowed values are: 14, 33342, Acridine Orange, Alexa Fluor 488, Alexa Fluor 555, Alexa Fluor 562/624, Alexa Fluor 568, Alexa Fluor 594, Alexa Fluor 647, Deep Red, PhenoVue Fluor 488, PhenoVue Fluor 512, PhenoVue Fluor 555, PhenoVue Fluor 568, PhenoVue Fluor 641, Texas Red, None
 ```
 
 `Label_Mechanism` (Mechanism of labeling reagent):
