@@ -84,9 +84,141 @@
             "Cell_Line_Type": "lung cancer",
             "Cell_Line_Organism": "Homo sapiens"
         },
+        "A-673": {
+            "Cell_Line_Type": "Ewing's sarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "ATRT-310": {
+            "Cell_Line_Type": "Atypical teratoid rhabdoid tumor",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "ATRT-311 FHTC": {
+            "Cell_Line_Type": "Atypical teratoid rhabdoid tumor",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
         "C2C12": {
             "Cell_Line_Type": "myoblast",
             "Cell_Line_Organism": "Mus musculus"
+        },
+        "CCD 841 CoN": {
+            "Cell_Line_Type": "Colon epithelium",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CF1500": {
+            "Cell_Line_Type": "Myoepithelial carcinoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-10": {
+            "Cell_Line_Type": "Primitive neuroectodermal tumor",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-113": {
+            "Cell_Line_Type": "Primitive neuroectodermal tumor / Medulloblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-186": {
+            "Cell_Line_Type": "Rhabdomyosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-194": {
+            "Cell_Line_Type": "Retinoblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-196": {
+            "Cell_Line_Type": "Retinoblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-200": {
+            "Cell_Line_Type": "Glioblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-203": {
+            "Cell_Line_Type": "Retinoblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-210": {
+            "Cell_Line_Type": "Retinoblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-218": {
+            "Cell_Line_Type": "Primitive neuroectodermal tumor",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-25": {
+            "Cell_Line_Type": "Primitive neuroectodermal tumor",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-258": {
+            "Cell_Line_Type": "Primitive neuroectodermal tumor",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHLA-262": {
+            "Cell_Line_Type": "Rhabdomyosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHP-134": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHP-212": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHP-212-1020": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "CHP-212-EV": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "COG-AR-397hnb": {
+            "Cell_Line_Type": "Atypical teratoid rhabdoid tumor",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "COG-E-352": {
+            "Cell_Line_Type": "Ewing's sarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "COG-EP-280": {
+            "Cell_Line_Type": "Ependymoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "COG-R-466h": {
+            "Cell_Line_Type": "Rhabdomyosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "COG-W-408": {
+            "Cell_Line_Type": "Wilms' tumor",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "D283": {
+            "Cell_Line_Type": "Medulloblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "D425": {
+            "Cell_Line_Type": "Medulloblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "DAOY": {
+            "Cell_Line_Type": "Medulloblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "EPD-210 FHTC": {
+            "Cell_Line_Type": "Ependymoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "G292": {
+            "Cell_Line_Type": "Osteosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "G401": {
+            "Cell_Line_Type": "Rhabdoid tumor",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "G402": {
+            "Cell_Line_Type": "Rhabdoid tumor",
+            "Cell_Line_Organism": "Homo sapiens"
         },
         "HEK293T": {
             "Cell_Line_Type": "embryonic kidney",
@@ -104,16 +236,124 @@
             "Cell_Line_Type": "liver cancer",
             "Cell_Line_Organism": "Homo sapiens"
         },
+        "HMC3": {
+            "Cell_Line_Type": "Microglia",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
         "Huh7": {
             "Cell_Line_Type": "liver cancer",
             "Cell_Line_Organism": "Homo sapiens"
         },
+        "IMR32": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "KNS-42": {
+            "Cell_Line_Type": "Glioma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "KP-N-YN": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
         "N2a": {
-            "Cell_Line_Type": "neuroblastoma",
+            "Cell_Line_Type": "Neuroblastoma",
             "Cell_Line_Organism": "Mus musculus"
         },
+        "NB-1": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "ONS-76": {
+            "Cell_Line_Type": "Medulloblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "PA1": {
+            "Cell_Line_Type": "Mixed Germ Cell",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "PBT-04FH": {
+            "Cell_Line_Type": "Glioma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "PBT-05FH": {
+            "Cell_Line_Type": "Glioma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "RD": {
+            "Cell_Line_Type": "Rhabdomyosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "RH-30": {
+            "Cell_Line_Type": "Rhabdomyosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "RH-4": {
+            "Cell_Line_Type": "Rhabdomyosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "RH-41": {
+            "Cell_Line_Type": "Rhabdomyosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "Saos-2": {
+            "Cell_Line_Type": "Osteosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
         "SH-SY5Y": {
-            "Cell_Line_Type": "neuroblastoma",
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "SJ-GBM2": {
+            "Cell_Line_Type": "Glioblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "SJSA-1": {
+            "Cell_Line_Type": "Osteosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "SK-N-AS": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "SK-N-DZ": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "SK-N-MC": {
+            "Cell_Line_Type": "Ewing's sarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "SKNAS-1020": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "SKNAS-EV": {
+            "Cell_Line_Type": "Neuroblastoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "TC-71": {
+            "Cell_Line_Type": "Ewing's sarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "U2-OS": {
+            "Cell_Line_Type": "Osteosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "U2OS": {
+            "Cell_Line_Type": "Osteosarcoma",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "WI-38": {
+            "Cell_Line_Type": "Lung fibroblast",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "WPMY-1": {
+            "Cell_Line_Type": "Prostate stromal myofibroblast",
+            "Cell_Line_Organism": "Homo sapiens"
+        },
+        "X0092": {
+            "Cell_Line_Type": "Myoepithelial carcinoma",
             "Cell_Line_Organism": "Homo sapiens"
         }
     }
