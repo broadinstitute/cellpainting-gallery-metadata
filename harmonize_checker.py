@@ -11,6 +11,27 @@ def load_dict(ontology_json):
     return ontology_dict
 
 
+def _is_valid_multivalue(cell, values):
+    """True if cell is one ontology value, or a comma-separated list of ontology values.
+
+    Some ontology values themselves contain commas (e.g. "Golgi, Plasma Membrane"),
+    so the cell is split on commas and every contiguous run of parts is tried as a value.
+    """
+    if cell in values:
+        return True
+    if not isinstance(cell, str):
+        return False
+    parts = [p.strip() for p in cell.split(",")]
+    value_set = set(values)
+    ok = [True] + [False] * len(parts)  # ok[i]: parts[:i] can be fully segmented
+    for i in range(1, len(parts) + 1):
+        for j in range(i):
+            if ok[j] and ", ".join(parts[j:i]) in value_set:
+                ok[i] = True
+                break
+    return ok[len(parts)]
+
+
 def check_columns(ontology_json, df, ret='full_df'):
     type_dict = {"str": "string", "float": "Float64", "int": "Int64",
                  "Int64": "Int64", "Float64": "Float64", "string": "string"}
@@ -39,11 +60,12 @@ def check_columns(ontology_json, df, ret='full_df'):
                 print(f"Could not convert column {column} to type {to_type}: {e}")
             if ontology_dict[column]["Harmonize"]:
                 values = ontology_dict[column]["Values"]
-                if np.all(df[column].dropna().isin(values)):
+                u = df[column].dropna().unique()
+                outlier_list = [x for x in u if not _is_valid_multivalue(x, values)]
+                if not outlier_list:
                     continue
                 else:
-                    u = df[column].dropna().unique()
-                    outliers = ", ".join(map(str, u[~np.isin(u, values)]))
+                    outliers = ", ".join(map(str, outlier_list))
                     print(f"Column {column} is not harmonized, {outliers} not in values")
 
     # Remove extra columns
