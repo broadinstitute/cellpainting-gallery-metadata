@@ -31,16 +31,32 @@ class Project:
         platemap_txt_batch,
         platemap_txt_name,
         external_tsv,
-        external_merge_regex
+        external_merge_regex,
+        load_data_csv_name=None,
     ):
+        """
+        load_data_csv_name : optional list of str, same length/order as load_data_csvs.
+            For datasets where the same plate is acquired multiple times (one load_data
+            csv per acquisition). Added as a helper column "Plate_Acquisition"; it is not
+            in the ontology so it is dropped at final harmonization.
+        """
 
         # Find and concatenate all the needed and available files
         # load_data_csv_paths, load_data_csv_batch, platemap_csv_paths, platemap_csv_batch, platemap_txt_paths, platemap_txt_batch, platemap_txt_pert, external_tsv_paths = self.parse_files()
         # Need to start with the setup columns
         self.setup_cols = self.initialize_df()
 
+        ld_add_col = ["Batch"]
+        ld_add_value = [load_data_csv_batch]
+        if load_data_csv_name is not None:
+            assert len(load_data_csv_name) == len(
+                load_data_csvs
+            ), "load_data_csv_name must be the same length as load_data_csvs"
+            ld_add_col.append("Plate_Acquisition")
+            ld_add_value.append(load_data_csv_name)
+
         self.master_df = self.collate_df(
-            load_data_csvs, sep=",", add_col=["Batch"], add_value=[load_data_csv_batch]
+            load_data_csvs, sep=",", add_col=ld_add_col, add_value=ld_add_value
         )
 
         if len(platemap_csvs) > 0:
