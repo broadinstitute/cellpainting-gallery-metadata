@@ -12,23 +12,39 @@ def load_dict(ontology_json):
 
 
 def check_columns(ontology_json, df, ret='full_df'):
-    type_dict = {"str": "string", "float": "Float64", "int": "Int64"}
+    type_dict = {"str": "string", "float": "Float64", "int": "Int64",
+                 "Int64": "Int64", "Float64": "Float64", "string": "string"}
     ontology_dict = load_dict(ontology_json)
+    df = df.copy()  # avoid SettingWithCopyWarning when df is a slice of another frame
     for column in ontology_dict.keys():
         if column in df.columns:
             to_type = type_dict[ontology_dict[column]["Type"]]
             try:
-                df[column] = df[column].astype(to_type)
-            except:
-                print(f"Could not convert column {column} to type {to_type}")
+                if to_type in ("Int64", "Float64"):
+                    # numeric strings like "1.0" are fine; NaN/None become <NA>
+                    # the string "None" is treated as missing in numeric columns
+                    raw = df[column].mask(df[column].isin(["None"]))
+                    numeric = pd.to_numeric(raw, errors="coerce")
+                    bad = raw.notna() & numeric.isna()
+                    if to_type == "Int64":
+                        bad |= numeric.notna() & (numeric % 1 != 0)
+                    if bad.any():
+                        raise ValueError(
+                            f"non-{to_type} values: {df.loc[bad, column].unique().tolist()}"
+                        )
+                    df[column] = numeric.astype(to_type)
+                else:
+                    df[column] = df[column].astype(to_type)
+            except Exception as e:
+                print(f"Could not convert column {column} to type {to_type}: {e}")
             if ontology_dict[column]["Harmonize"]:
                 values = ontology_dict[column]["Values"]
                 if np.all(df[column].dropna().isin(values)):
                     continue
                 else:
                     u = df[column].dropna().unique()
-                    outlier = u[~np.isin(u, values)]
-                    print(f"Column {column} is not harmonized, {outlier} not in values")
+                    outliers = ", ".join(map(str, u[~np.isin(u, values)]))
+                    print(f"Column {column} is not harmonized, {outliers} not in values")
 
     # Remove extra columns
     valid_cols = set(ontology_dict.keys())
