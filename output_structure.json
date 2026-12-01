@@ -6,6 +6,7 @@
         "Well" : [".*Well$", "well_position"],
         "Site" : [".*Site"],
         "Cell_Line_Name" : ["^cell.*line$", "^cells/well$"],
+        "Cell_Seeding_Density" : [".*density$"],
         "Image_Size_X" : [".*ImageSizeX"],
         "Image_Size_Y" : [".*ImageSizeY"],
         "Image_Position_Z" : [".*PlaneID", ".*ZPlane"],
